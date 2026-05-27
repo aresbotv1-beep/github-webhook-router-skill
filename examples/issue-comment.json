@@ -1,0 +1,16 @@
+{
+  "action": "created",
+  "repository": { "full_name": "example-org/example-repo", "name": "example-repo" },
+  "sender": { "login": "aresbotv1-beep" },
+  "issue": {
+    "number": 42,
+    "title": "API contract drift",
+    "html_url": "https://github.com/example-org/example-repo/issues/42",
+    "labels": [{ "name": "implementation" }, { "name": "api" }]
+  },
+  "comment": {
+    "body": "Codex, implement the accepted contract and run the focused tests.",
+    "html_url": "https://github.com/example-org/example-repo/issues/42#issuecomment-1",
+    "user": { "login": "aresbotv1-beep" }
+  }
+}

@@ -1,0 +1,71 @@
+default_agent: clicky_claude
+
+agents:
+  codex:
+    display_name: Codex
+    keywords:
+      - codex
+      - implementation
+      - implement
+      - backend
+      - api
+      - test
+      - failing test
+      - bugfix
+      - refactor
+      - contract
+    labels:
+      - codex
+      - implementation
+      - backend
+      - api
+      - bug
+  cursor:
+    display_name: Cursor
+    keywords:
+      - cursor
+      - frontend
+      - ui
+      - ux
+      - css
+      - design
+      - component
+      - layout
+      - animation
+      - responsive
+    labels:
+      - cursor
+      - frontend
+      - ui
+      - design
+  clicky_claude:
+    display_name: Clicky/Claude
+    keywords:
+      - claude
+      - clicky
+      - review
+      - product
+      - copy
+      - planning
+      - triage
+      - summarize
+    labels:
+      - claude
+      - clicky
+      - review
+      - planning
+
+implementation_events:
+  - push
+  - pull_request
+
+frontend_file_patterns:
+  - "*.css"
+  - "*.scss"
+  - "*.tsx"
+  - "*.jsx"
+  - "*.vue"
+  - "*.svelte"
+  - "app/**"
+  - "components/**"
+  - "src/components/**"
